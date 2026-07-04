@@ -54,15 +54,6 @@
 
 ---
 
-## GitHub Statistics 📊
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ChristianChinchilla&show_icons=true&theme=github_dark&hide_border=true" alt="Christian's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChristianChinchilla&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-</div>
-
----
-
 ## Contact me 📬
 
 <div align="center">
