@@ -1,19 +1,19 @@
 <div align="center">
 
-# Hi, I'm Christian Chinchilla 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=170&section=header&text=Christian%20Chinchilla&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20USAC&descAlignY=58&descSize=16" alt="Profile header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Learning+Software+Development;Student+at+USAC;Building+projects+step+by+step" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Learning+Software+Development;Building+projects+step+by+step;Exploring+web+development+and+databases;Always+improving+my+skills" alt="Typing SVG" />
 
 </div>
 
 ---
 
-## About me 🔍
+## About me 🔎
 
 - 🌱 I am a Computer Science student at **Universidad de San Carlos de Guatemala (USAC)**.
 - 💻 I enjoy learning software development through academic and personal projects.
 - 🧠 I am interested in web development, databases, algorithms, and problem solving.
-
+- 🚀 I like building simple, useful applications while improving my developer workflow.
 
 ---
 
@@ -25,7 +25,7 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,java,cpp" alt="Programming languages and web basics" />
 </div>
 
-###  📁 Frameworks and libraries
+### 📁 Frameworks and libraries
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,django,flask" alt="Frameworks and libraries" />
@@ -62,4 +62,13 @@
   </a>
 </div>
 
-<!-- Send me your email and I will add an email badge here. -->
+<!-- Send me your email or LinkedIn URL and I will add contact badges here. -->
+
+---
+
+<div align="center">
+  <strong>Thanks for visiting my profile.</strong><br />
+  Always learning, always building. 🚀
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=110&section=footer" alt="Profile footer" />
