@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="SQL">
+  <rect width="256" height="256" rx="60" fill="#F4F2ED" />
+  <!-- Database Cylinder -->
+  <g transform="translate(56, 36)">
+    <ellipse cx="72" cy="24" rx="56" ry="18" fill="#38BDF8" />
+    <path d="M16 24 v34 c0 10 25 18 56 18 s56-8 56-18 V24 c0 10-25 18-56 18 S16 34 16 24z" fill="#0EA5E9" />
+    <path d="M16 62 v34 c0 10 25 18 56 18 s56-8 56-18 V62 c0 10-25 18-56 18 S16 72 16 62z" fill="#0284C7" />
+    <path d="M16 100 v24 c0 10 25 18 56 18 s56-8 56-18 v-24 c0 10-25 18-56 18 s-56-8-56-18z" fill="#0369A1" />
+  </g>
+  <!-- Crisp SQL Label Pill -->
+  <rect x="44" y="156" width="168" height="58" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-width="4" />
+  <text x="128" y="198" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="3" fill="#0369A1">SQL</text>
+</svg>
