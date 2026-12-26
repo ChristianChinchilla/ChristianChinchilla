@@ -1,74 +1,35 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=170&section=header&text=Christian%20Chinchilla&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20USAC&descAlignY=58&descSize=16" alt="Profile header" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Learning+Software+Development;Building+projects+step+by+step;Exploring+web+development+and+databases;Always+improving+my+skills" alt="Typing SVG" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Christian Chinchilla — Computer Science and Systems Engineering Student at USAC" src="./assets/header-light.svg" width="100%" />
+  </picture>
 </div>
 
----
+<br />
 
-## About me 🔎
+## About
 
-- 🌱 I am a Computer Science student at **Universidad de San Carlos de Guatemala (USAC)**.
-- 💻 I enjoy learning software development through academic and personal projects.
-- 🧠 I am interested in web development, databases, algorithms, and problem solving.
-- 🚀 I like building simple, useful applications while improving my developer workflow.
+I'm a Computer Science and Systems Engineering student at **Universidad de San Carlos de Guatemala (USAC)**. I learn software development mainly through academic and personal projects, with a focus on web development, databases, algorithms, and problem solving.
 
----
+I enjoy building simple, practical applications and steadily improving my development workflow.
 
-## My Skills 👾
+<br />
 
-### 💾 Programming languages and web basics
+## Technical Stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,java,cpp" alt="Programming languages and web basics" />
-</div>
+| Area | Technologies |
+| :--- | :--- |
+| **Languages & Web** | `HTML` `CSS` `JavaScript` `TypeScript` `Python` `Java` `C++` |
+| **Frameworks & Runtime** | `React` `Node.js` `Express` `Tailwind CSS` `Django` `Flask` |
+| **Databases** | `PostgreSQL` `MySQL` `Oracle` |
+| **Tools & Workflow** | `Git` `GitHub` `Docker` `VS Code` `Visual Studio` `npm` `Vite` `Postman` `DBeaver` |
+| **Operating Systems** | `Windows` `Linux` `Ubuntu` `Fedora` |
 
-### 📁 Frameworks and libraries
+<br />
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,django,flask" alt="Frameworks and libraries" />
-</div>
+## Connect
 
-### 🔐 Databases
+- [GitHub Profile](https://github.com/ChristianChinchilla) · [Repositories](https://github.com/ChristianChinchilla?tab=repositories)
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
-  <img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle" />
-</div>
-
-### 🛡️ Tools and development workflow
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio,npm,vite,postman" alt="Tools and development workflow" />
-  <img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" alt="DBeaver" />
-</div>
-
-### 🤖 Operating systems
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu" alt="Operating systems" />
-  <img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg" alt="Fedora" />
-</div>
-
----
-
-## Contact me 📬
-
-<div align="center">
-  <a href="https://github.com/ChristianChinchilla">
-    <img src="https://img.shields.io/badge/GitHub-ChristianChinchilla-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</div>
-
-<!-- Send me your email or LinkedIn URL and I will add contact badges here. -->
-
----
-
-<div align="center">
-  <strong>Thanks for visiting my profile.</strong><br />
-  Always learning, always building. 🚀
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=110&section=footer" alt="Profile footer" />
+<!-- Add your email or LinkedIn URL here whenever you want to display them publicly. -->

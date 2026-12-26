@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">Christian Chinchilla — Computer Science and Systems Engineering Student at USAC</title>
+  <desc id="desc">Minimalist light-mode profile banner for Christian Chinchilla with subtle animated focus areas and geometric network lines.</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F3F6FA" />
+    </linearGradient>
+
+    <radialGradient id="glow-blue" cx="78%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-teal" cx="84%" cy="66%" r="28%">
+      <stop offset="0%" stop-color="#0F9D8A" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#0F9D8A" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969DA" />
+      <stop offset="100%" stop-color="#0F9D8A" />
+    </linearGradient>
+
+    <linearGradient id="grid-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
+    </linearGradient>
+
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#C4CDD5" />
+    </pattern>
+
+    <mask id="grid-mask">
+      <rect width="860" height="220" fill="url(#grid-fade)" />
+    </mask>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="858" height="218" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      fill: #57606A;
+    }
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: -0.7px;
+      fill: #1F2328;
+    }
+    .role {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      font-weight: 400;
+      fill: #57606A;
+    }
+    .focus-label {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      fill: #0969DA;
+    }
+    .focus-text {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 400;
+      fill: #24292F;
+    }
+
+    .focus-item {
+      opacity: 0;
+      animation: cycleFocus 12s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    .f1 { animation-delay: -0.6s; }
+    .f2 { animation-delay: 2.4s; }
+    .f3 { animation-delay: 5.4s; }
+    .f4 { animation-delay: 8.4s; }
+
+    @keyframes cycleFocus {
+      0%   { opacity: 0; transform: translateY(5px); }
+      4%   { opacity: 1; transform: translateY(0); }
+      21%  { opacity: 1; transform: translateY(0); }
+      25%  { opacity: 0; transform: translateY(-5px); }
+      100% { opacity: 0; transform: translateY(-5px); }
+    }
+
+    .status-ring {
+      transform-origin: 48px 48px;
+      animation: pulseRing 3.4s ease-out infinite;
+    }
+
+    @keyframes pulseRing {
+      0%   { transform: scale(1); opacity: 0.55; }
+      70%  { transform: scale(2.6); opacity: 0; }
+      100% { transform: scale(2.6); opacity: 0; }
+    }
+
+    .signal-a {
+      stroke-dasharray: 18 100;
+      stroke-dashoffset: 18;
+      animation: flowA 6.4s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+    }
+
+    .signal-b {
+      stroke-dasharray: 20 100;
+      stroke-dashoffset: 20;
+      animation: flowB 7.8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+      animation-delay: -2.4s;
+    }
+
+    @keyframes flowA {
+      0%   { stroke-dashoffset: 18; opacity: 0; }
+      8%   { opacity: 0.9; }
+      68%  { stroke-dashoffset: -100; opacity: 0.9; }
+      76%  { stroke-dashoffset: -100; opacity: 0; }
+      100% { stroke-dashoffset: -100; opacity: 0; }
+    }
+
+    @keyframes flowB {
+      0%   { stroke-dashoffset: 20; opacity: 0; }
+      8%   { opacity: 0.85; }
+      70%  { stroke-dashoffset: -100; opacity: 0.85; }
+      78%  { stroke-dashoffset: -100; opacity: 0; }
+      100% { stroke-dashoffset: -100; opacity: 0; }
+    }
+
+    .halo {
+      animation: breathe 4.8s ease-in-out infinite;
+    }
+    .halo-delay {
+      animation: breathe 4.8s ease-in-out infinite;
+      animation-delay: -2.4s;
+    }
+
+    @keyframes breathe {
+      0%, 100% { opacity: 0.14; }
+      50%      { opacity: 0.34; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .focus-item, .status-ring, .signal-a, .signal-b, .halo, .halo-delay {
+        animation: none;
+      }
+      .f1 { opacity: 1; transform: none; }
+      .f2, .f3, .f4 { opacity: 0; }
+      .status-ring { opacity: 0; }
+      .signal-a, .signal-b { opacity: 0; }
+    }
+  </style>
+
+  <!-- Card Surface -->
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="858" height="218" rx="14" fill="url(#bg-grad)" />
+    <rect x="1" y="1" width="858" height="218" fill="url(#glow-blue)" />
+    <rect x="1" y="1" width="858" height="218" fill="url(#glow-teal)" />
+    <rect x="0" y="0" width="860" height="220" fill="url(#dot-grid)" mask="url(#grid-mask)" opacity="0.85" />
+    <rect x="44" y="1" width="96" height="2.5" rx="1.25" fill="url(#accent-bar)" />
+  </g>
+
+  <!-- Card Border -->
+  <rect x="1" y="1" width="858" height="218" rx="14" fill="none" stroke="#D0D7DE" stroke-width="1" />
+
+  <!-- Left Content -->
+  <g>
+    <!-- Eyebrow -->
+    <circle cx="48" cy="48" r="3.2" fill="none" stroke="#0F9D8A" stroke-width="1.2" class="status-ring" />
+    <circle cx="48" cy="48" r="3.2" fill="#0F9D8A" />
+    <text x="61" y="52" class="eyebrow">USAC · GUATEMALA</text>
+
+    <!-- Title & Role -->
+    <text x="44" y="102" class="name">Christian Chinchilla</text>
+    <text x="44" y="131" class="role">Computer Science &amp; Systems Engineering Student</text>
+
+    <!-- Hairline Separator -->
+    <line x1="44" y1="154" x2="452" y2="154" stroke="#D8DEE4" stroke-width="1" />
+
+    <!-- Animated Focus Ticker -->
+    <text x="44" y="181" class="focus-label">focus &#x203A;</text>
+    <g class="focus-item f1">
+      <text x="106" y="181" class="focus-text">Web development</text>
+    </g>
+    <g class="focus-item f2">
+      <text x="106" y="181" class="focus-text">Relational databases</text>
+    </g>
+    <g class="focus-item f3">
+      <text x="106" y="181" class="focus-text">Algorithms &amp; problem solving</text>
+    </g>
+    <g class="focus-item f4">
+      <text x="106" y="181" class="focus-text">Simple, practical applications</text>
+    </g>
+  </g>
+
+  <!-- Right Minimalist Geometric Network -->
+  <g>
+    <!-- Base Edges -->
+    <g stroke="#C8D1DA" stroke-width="1.25" fill="none" stroke-linecap="round">
+      <line x1="598" y1="76" x2="684" y2="52" />
+      <line x1="684" y1="52" x2="782" y2="78" />
+      <line x1="598" y1="76" x2="628" y2="152" />
+      <line x1="684" y1="52" x2="722" y2="128" />
+      <line x1="782" y1="78" x2="722" y2="128" />
+      <line x1="628" y1="152" x2="722" y2="128" />
+      <line x1="722" y1="128" x2="796" y2="162" />
+      <line x1="628" y1="152" x2="676" y2="174" />
+      <line x1="676" y1="174" x2="722" y2="128" />
+    </g>
+
+    <!-- Animated Signals -->
+    <path d="M598 76 L684 52 L722 128 L796 162" pathLength="100" fill="none" stroke="#0969DA" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="signal-a" />
+    <path d="M628 152 L722 128 L782 78" pathLength="100" fill="none" stroke="#0F9D8A" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="signal-b" />
+
+    <!-- Accent Halos -->
+    <circle cx="684" cy="52" r="12" fill="#0969DA" class="halo" />
+    <circle cx="722" cy="128" r="13" fill="#0F9D8A" class="halo-delay" />
+
+    <!-- Nodes -->
+    <circle cx="598" cy="76" r="4" fill="#FFFFFF" stroke="#0969DA" stroke-width="1.5" />
+    <circle cx="684" cy="52" r="5" fill="#0969DA" />
+    <circle cx="782" cy="78" r="4" fill="#FFFFFF" stroke="#0F9D8A" stroke-width="1.5" />
+    <circle cx="628" cy="152" r="4.2" fill="#FFFFFF" stroke="#6E7781" stroke-width="1.5" />
+    <circle cx="722" cy="128" r="5.5" fill="#0F9D8A" />
+    <circle cx="796" cy="162" r="4" fill="#FFFFFF" stroke="#0969DA" stroke-width="1.5" />
+    <circle cx="676" cy="174" r="3" fill="#6E7781" opacity="0.65" />
+  </g>
+</svg>
