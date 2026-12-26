@@ -1,235 +1,242 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="title desc">
   <title id="title">Christian Chinchilla — Computer Science and Systems Engineering Student at USAC</title>
-  <desc id="desc">Minimalist dark-mode profile banner for Christian Chinchilla with subtle animated focus areas and geometric network lines.</desc>
+  <desc id="desc">Dark-mode hero banner for Christian Chinchilla featuring a glowing geometric network, focus tags, and USAC Guatemala identity.</desc>
 
   <defs>
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1117" />
-      <stop offset="100%" stop-color="#131B26" />
+      <stop offset="0%" stop-color="#0B1018" />
+      <stop offset="55%" stop-color="#0F1724" />
+      <stop offset="100%" stop-color="#132033" />
     </linearGradient>
 
-    <radialGradient id="glow-blue" cx="78%" cy="46%" r="36%">
-      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14" />
+    <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#E6F1FF" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+
+    <radialGradient id="glow-blue" cx="76%" cy="44%" r="42%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.08" />
       <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glow-teal" cx="84%" cy="66%" r="28%">
-      <stop offset="0%" stop-color="#39D0B8" stop-opacity="0.10" />
+    <radialGradient id="glow-teal" cx="85%" cy="72%" r="32%">
+      <stop offset="0%" stop-color="#39D0B8" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#39D0B8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-left" cx="14%" cy="18%" r="34%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
     </radialGradient>
 
     <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#58A6FF" />
-      <stop offset="100%" stop-color="#39D0B8" />
+      <stop offset="55%" stop-color="#39D0B8" />
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
     </linearGradient>
 
     <linearGradient id="grid-fade" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.7" />
+      <stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="76%" stop-color="#FFFFFF" stop-opacity="0.75" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
     </linearGradient>
 
-    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.9" fill="#30363D" />
+    <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#3B4A62" />
     </pattern>
 
     <mask id="grid-mask">
-      <rect width="860" height="220" fill="url(#grid-fade)" />
+      <rect width="900" height="260" fill="url(#grid-fade)" />
     </mask>
 
     <clipPath id="card-clip">
-      <rect x="1" y="1" width="858" height="218" rx="14" />
+      <rect x="1" y="1" width="898" height="258" rx="16" />
     </clipPath>
   </defs>
 
   <style>
     .eyebrow {
-      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
       font-size: 11px;
       font-weight: 600;
-      letter-spacing: 1.8px;
-      fill: #8B949E;
+      letter-spacing: 1.6px;
+      fill: #9FB3C8;
     }
     .name {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-      font-size: 36px;
-      font-weight: 700;
-      letter-spacing: -0.7px;
-      fill: #F0F6FC;
+      font-size: 44px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      fill: url(#name-grad);
     }
     .role {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-      font-size: 15.5px;
+      font-size: 16.5px;
       font-weight: 400;
-      fill: #8B949E;
+      fill: #9AA8B8;
     }
-    .focus-label {
-      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
-      font-size: 12.5px;
+    .pill-text {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 500;
+      fill: #C9D9EC;
+    }
+    .code-ghost {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 13px;
       font-weight: 600;
       fill: #58A6FF;
-    }
-    .focus-text {
-      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
-      font-size: 12.5px;
-      font-weight: 400;
-      fill: #C9D1D9;
-    }
-
-    .focus-item {
-      opacity: 0;
-      animation: cycleFocus 12s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-    }
-    .f1 { animation-delay: -0.6s; }
-    .f2 { animation-delay: 2.4s; }
-    .f3 { animation-delay: 5.4s; }
-    .f4 { animation-delay: 8.4s; }
-
-    @keyframes cycleFocus {
-      0%   { opacity: 0; transform: translateY(5px); }
-      4%   { opacity: 1; transform: translateY(0); }
-      21%  { opacity: 1; transform: translateY(0); }
-      25%  { opacity: 0; transform: translateY(-5px); }
-      100% { opacity: 0; transform: translateY(-5px); }
+      opacity: 0.24;
     }
 
     .status-ring {
-      transform-origin: 48px 48px;
-      animation: pulseRing 3.4s ease-out infinite;
+      transform-origin: 62px 54px;
+      animation: pulseRing 3.2s ease-out infinite;
     }
-
     @keyframes pulseRing {
-      0%   { transform: scale(1); opacity: 0.55; }
-      70%  { transform: scale(2.6); opacity: 0; }
-      100% { transform: scale(2.6); opacity: 0; }
+      0%   { transform: scale(1); opacity: 0.65; }
+      70%  { transform: scale(2.8); opacity: 0; }
+      100% { transform: scale(2.8); opacity: 0; }
     }
 
     .signal-a {
-      stroke-dasharray: 18 100;
-      stroke-dashoffset: 18;
-      animation: flowA 6.4s cubic-bezier(0.45, 0, 0.55, 1) infinite;
-    }
-
-    .signal-b {
       stroke-dasharray: 20 100;
       stroke-dashoffset: 20;
-      animation: flowB 7.8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
-      animation-delay: -2.4s;
+      animation: flowA 5.8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
     }
-
+    .signal-b {
+      stroke-dasharray: 22 100;
+      stroke-dashoffset: 22;
+      animation: flowB 7.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+      animation-delay: -2.2s;
+    }
+    .signal-c {
+      stroke-dasharray: 16 100;
+      stroke-dashoffset: 16;
+      animation: flowA 6.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+      animation-delay: -4.1s;
+    }
     @keyframes flowA {
-      0%   { stroke-dashoffset: 18; opacity: 0; }
-      8%   { opacity: 0.9; }
-      68%  { stroke-dashoffset: -100; opacity: 0.9; }
-      76%  { stroke-dashoffset: -100; opacity: 0; }
+      0%   { stroke-dashoffset: 20; opacity: 0; }
+      10%  { opacity: 0.95; }
+      70%  { stroke-dashoffset: -100; opacity: 0.95; }
+      80%  { stroke-dashoffset: -100; opacity: 0; }
       100% { stroke-dashoffset: -100; opacity: 0; }
     }
-
     @keyframes flowB {
-      0%   { stroke-dashoffset: 20; opacity: 0; }
-      8%   { opacity: 0.85; }
-      70%  { stroke-dashoffset: -100; opacity: 0.85; }
-      78%  { stroke-dashoffset: -100; opacity: 0; }
+      0%   { stroke-dashoffset: 22; opacity: 0; }
+      10%  { opacity: 0.9; }
+      72%  { stroke-dashoffset: -100; opacity: 0.9; }
+      82%  { stroke-dashoffset: -100; opacity: 0; }
       100% { stroke-dashoffset: -100; opacity: 0; }
     }
 
     .halo {
-      animation: breathe 4.8s ease-in-out infinite;
+      animation: breathe 4.6s ease-in-out infinite;
     }
     .halo-delay {
-      animation: breathe 4.8s ease-in-out infinite;
-      animation-delay: -2.4s;
+      animation: breathe 4.6s ease-in-out infinite;
+      animation-delay: -2.3s;
     }
-
     @keyframes breathe {
       0%, 100% { opacity: 0.22; }
-      50%      { opacity: 0.50; }
+      50%      { opacity: 0.55; }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .focus-item, .status-ring, .signal-a, .signal-b, .halo, .halo-delay {
-        animation: none;
-      }
-      .f1 { opacity: 1; transform: none; }
-      .f2, .f3, .f4 { opacity: 0; }
-      .status-ring { opacity: 0; }
-      .signal-a, .signal-b { opacity: 0; }
+      .status-ring, .signal-a, .signal-b, .signal-c, .halo, .halo-delay { animation: none; }
+      .status-ring, .signal-a, .signal-b, .signal-c { opacity: 0; }
     }
   </style>
 
   <!-- Card Surface -->
   <g clip-path="url(#card-clip)">
-    <rect x="1" y="1" width="858" height="218" rx="14" fill="url(#bg-grad)" />
-    <rect x="1" y="1" width="858" height="218" fill="url(#glow-blue)" />
-    <rect x="1" y="1" width="858" height="218" fill="url(#glow-teal)" />
-    <rect x="0" y="0" width="860" height="220" fill="url(#dot-grid)" mask="url(#grid-mask)" opacity="0.65" />
-    <rect x="44" y="1" width="96" height="2.5" rx="1.25" fill="url(#accent-bar)" />
+    <rect x="1" y="1" width="898" height="258" rx="16" fill="url(#bg-grad)" />
+    <rect x="1" y="1" width="898" height="258" fill="url(#glow-left)" />
+    <rect x="1" y="1" width="898" height="258" fill="url(#glow-blue)" />
+    <rect x="1" y="1" width="898" height="258" fill="url(#glow-teal)" />
+    <rect x="0" y="0" width="900" height="260" fill="url(#dot-grid)" mask="url(#grid-mask)" opacity="0.72" />
+    <rect x="0" y="1" width="420" height="3" fill="url(#accent-bar)" />
   </g>
 
   <!-- Card Border -->
-  <rect x="1" y="1" width="858" height="218" rx="14" fill="none" stroke="#26303D" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="none" stroke="#263447" stroke-width="1.2" />
 
   <!-- Left Content -->
   <g>
-    <!-- Eyebrow -->
-    <circle cx="48" cy="48" r="3.2" fill="none" stroke="#39D0B8" stroke-width="1.2" class="status-ring" />
-    <circle cx="48" cy="48" r="3.2" fill="#39D0B8" />
-    <text x="61" y="52" class="eyebrow">USAC · GUATEMALA</text>
+    <!-- Location / University Badge Pill -->
+    <rect x="46" y="40" width="188" height="28" rx="14" fill="#162130" stroke="#283A52" stroke-width="1" />
+    <circle cx="62" cy="54" r="3.4" fill="none" stroke="#39D0B8" stroke-width="1.3" class="status-ring" />
+    <circle cx="62" cy="54" r="3.4" fill="#39D0B8" />
+    <text x="76" y="58" class="eyebrow">USAC · GUATEMALA</text>
 
-    <!-- Title & Role -->
-    <text x="44" y="102" class="name">Christian Chinchilla</text>
-    <text x="44" y="131" class="role">Computer Science &amp; Systems Engineering Student</text>
+    <!-- Display Name & Role -->
+    <text x="46" y="122" class="name">Christian Chinchilla</text>
+    <text x="46" y="154" class="role">Computer Science &amp; Systems Engineering Student</text>
 
-    <!-- Hairline Separator -->
-    <line x1="44" y1="154" x2="452" y2="154" stroke="#26303D" stroke-width="1" />
+    <!-- Focus Tag Pills -->
+    <g transform="translate(46, 184)">
+      <rect x="0" y="0" width="136" height="30" rx="8" fill="#142235" stroke="#284264" stroke-width="1" />
+      <circle cx="15" cy="15" r="3" fill="#58A6FF" />
+      <text x="26" y="19" class="pill-text">Web Development</text>
 
-    <!-- Animated Focus Ticker -->
-    <text x="44" y="181" class="focus-label">focus &#x203A;</text>
-    <g class="focus-item f1">
-      <text x="106" y="181" class="focus-text">Web development</text>
-    </g>
-    <g class="focus-item f2">
-      <text x="106" y="181" class="focus-text">Relational databases</text>
-    </g>
-    <g class="focus-item f3">
-      <text x="106" y="181" class="focus-text">Algorithms &amp; problem solving</text>
-    </g>
-    <g class="focus-item f4">
-      <text x="106" y="181" class="focus-text">Simple, practical applications</text>
+      <rect x="148" y="0" width="96" height="30" rx="8" fill="#12262A" stroke="#214E52" stroke-width="1" />
+      <circle cx="163" cy="15" r="3" fill="#39D0B8" />
+      <text x="174" y="19" class="pill-text">Databases</text>
+
+      <rect x="256" y="0" width="106" height="30" rx="8" fill="#172030" stroke="#2B3950" stroke-width="1" />
+      <circle cx="271" cy="15" r="3" fill="#A5B4FC" />
+      <text x="282" y="19" class="pill-text">Algorithms</text>
     </g>
   </g>
 
-  <!-- Right Minimalist Geometric Network -->
+  <!-- Right Creative Geometric Network -->
   <g>
-    <!-- Base Edges -->
-    <g stroke="#2D394A" stroke-width="1.25" fill="none" stroke-linecap="round">
-      <line x1="598" y1="76" x2="684" y2="52" />
-      <line x1="684" y1="52" x2="782" y2="78" />
-      <line x1="598" y1="76" x2="628" y2="152" />
-      <line x1="684" y1="52" x2="722" y2="128" />
-      <line x1="782" y1="78" x2="722" y2="128" />
-      <line x1="628" y1="152" x2="722" y2="128" />
-      <line x1="722" y1="128" x2="796" y2="162" />
-      <line x1="628" y1="152" x2="676" y2="174" />
-      <line x1="676" y1="174" x2="722" y2="128" />
+    <!-- Subtle Geometric Orbit Rings -->
+    <circle cx="724" cy="132" r="88" fill="none" stroke="#243347" stroke-width="1" stroke-dasharray="4 6" opacity="0.7" />
+    <circle cx="724" cy="132" r="46" fill="none" stroke="#243347" stroke-width="1" opacity="0.55" />
+
+    <!-- Discreet Code Symbols -->
+    <text x="580" y="52" class="code-ghost">&lt;/&gt;</text>
+    <text x="822" y="226" class="code-ghost">{ }</text>
+
+    <!-- Base Network Edges -->
+    <g stroke="#2C3E55" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <line x1="594" y1="88" x2="682" y2="54" />
+      <line x1="682" y1="54" x2="796" y2="74" />
+      <line x1="594" y1="88" x2="634" y2="178" />
+      <line x1="682" y1="54" x2="724" y2="132" />
+      <line x1="796" y1="74" x2="724" y2="132" />
+      <line x1="634" y1="178" x2="724" y2="132" />
+      <line x1="724" y1="132" x2="824" y2="176" />
+      <line x1="796" y1="74" x2="844" y2="132" />
+      <line x1="844" y1="132" x2="824" y2="176" />
+      <line x1="634" y1="178" x2="710" y2="206" />
+      <line x1="710" y1="206" x2="724" y2="132" />
     </g>
 
-    <!-- Animated Signals -->
-    <path d="M598 76 L684 52 L722 128 L796 162" pathLength="100" fill="none" stroke="#58A6FF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="signal-a" />
-    <path d="M628 152 L722 128 L782 78" pathLength="100" fill="none" stroke="#39D0B8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="signal-b" />
+    <!-- Animated Data Pulses -->
+    <path d="M594 88 L682 54 L724 132 L824 176" pathLength="100" fill="none" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="signal-a" />
+    <path d="M634 178 L724 132 L796 74 L844 132" pathLength="100" fill="none" stroke="#39D0B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="signal-b" />
+    <path d="M710 206 L724 132 L682 54" pathLength="100" fill="none" stroke="#93C5FD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="signal-c" />
 
-    <!-- Accent Halos -->
-    <circle cx="684" cy="52" r="12" fill="#58A6FF" class="halo" />
-    <circle cx="722" cy="128" r="13" fill="#39D0B8" class="halo-delay" />
+    <!-- Hub Halos -->
+    <circle cx="682" cy="54" r="14" fill="#58A6FF" class="halo" />
+    <circle cx="724" cy="132" r="16" fill="#39D0B8" class="halo-delay" />
+    <circle cx="824" cy="176" r="11" fill="#58A6FF" class="halo" />
 
     <!-- Nodes -->
-    <circle cx="598" cy="76" r="4" fill="#0D1117" stroke="#58A6FF" stroke-width="1.5" />
-    <circle cx="684" cy="52" r="5" fill="#58A6FF" />
-    <circle cx="782" cy="78" r="4" fill="#0D1117" stroke="#39D0B8" stroke-width="1.5" />
-    <circle cx="628" cy="152" r="4.2" fill="#0D1117" stroke="#8B949E" stroke-width="1.5" />
-    <circle cx="722" cy="128" r="5.5" fill="#39D0B8" />
-    <circle cx="796" cy="162" r="4" fill="#0D1117" stroke="#58A6FF" stroke-width="1.5" />
-    <circle cx="676" cy="174" r="3" fill="#8B949E" opacity="0.7" />
+    <circle cx="594" cy="88" r="4.5" fill="#0F1724" stroke="#58A6FF" stroke-width="1.8" />
+    <circle cx="682" cy="54" r="6" fill="#58A6FF" />
+    <circle cx="796" cy="74" r="4.5" fill="#0F1724" stroke="#39D0B8" stroke-width="1.8" />
+    <circle cx="844" cy="132" r="4" fill="#0F1724" stroke="#93C5FD" stroke-width="1.6" />
+    <circle cx="634" cy="178" r="4.8" fill="#0F1724" stroke="#8B949E" stroke-width="1.8" />
+    <circle cx="724" cy="132" r="7" fill="#39D0B8" />
+    <circle cx="724" cy="132" r="2.8" fill="#0B1018" />
+    <circle cx="824" cy="176" r="5" fill="#58A6FF" />
+    <circle cx="710" cy="206" r="3.6" fill="#93C5FD" opacity="0.85" />
   </g>
 </svg>

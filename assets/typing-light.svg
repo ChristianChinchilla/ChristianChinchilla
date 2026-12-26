@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 680 42" width="680" height="42" role="img" aria-label="Animated developer focus lines">
+  <style>
+    .prompt {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 700;
+      fill: #0F9D8A;
+    }
+    .typed {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 500;
+      fill: #0969DA;
+    }
+  </style>
+
+  <rect x="1" y="1" width="678" height="40" rx="20" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+  <text x="24" y="25.5" class="prompt">&#x276F;</text>
+
+  <path id="p0">
+    <animate id="d0" attributeName="d" begin="0s;d3.end" dur="4400ms" fill="freeze"
+      values="m46,25.5 h0 ; m46,25.5 h604 ; m46,25.5 h604 ; m46,25.5 h0"
+      keyTimes="0;0.42;0.84;1" />
+  </path>
+  <text class="typed" dominant-baseline="auto">
+    <textPath xlink:href="#p0" href="#p0">Learning software engineering through academic &amp; personal projects</textPath>
+  </text>
+
+  <path id="p1">
+    <animate id="d1" attributeName="d" begin="d0.end" dur="4400ms" fill="freeze"
+      values="m46,25.5 h0 ; m46,25.5 h604 ; m46,25.5 h604 ; m46,25.5 h0"
+      keyTimes="0;0.42;0.84;1" />
+  </path>
+  <text class="typed" dominant-baseline="auto">
+    <textPath xlink:href="#p1" href="#p1">Building web applications with React, Node.js, Django &amp; Flask</textPath>
+  </text>
+
+  <path id="p2">
+    <animate id="d2" attributeName="d" begin="d1.end" dur="4400ms" fill="freeze"
+      values="m46,25.5 h0 ; m46,25.5 h604 ; m46,25.5 h604 ; m46,25.5 h0"
+      keyTimes="0;0.42;0.84;1" />
+  </path>
+  <text class="typed" dominant-baseline="auto">
+    <textPath xlink:href="#p2" href="#p2">Working with PostgreSQL, MySQL &amp; Oracle databases</textPath>
+  </text>
+
+  <path id="p3">
+    <animate id="d3" attributeName="d" begin="d2.end" dur="4400ms" fill="freeze"
+      values="m46,25.5 h0 ; m46,25.5 h604 ; m46,25.5 h604 ; m46,25.5 h0"
+      keyTimes="0;0.42;0.84;1" />
+  </path>
+  <text class="typed" dominant-baseline="auto">
+    <textPath xlink:href="#p3" href="#p3">Exploring algorithms, problem solving &amp; cleaner developer workflows</textPath>
+  </text>
+</svg>
