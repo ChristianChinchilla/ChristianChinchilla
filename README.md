@@ -40,42 +40,106 @@ Hi, I'm **Christian** — a Computer Science and Systems Engineering student at 
 ## 🛠️ Tech Stack
 
 #### Programming Languages
-<p>
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,js,ts,cs,cpp&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,js,ts,cs,cpp&theme=light" />
-    <img height="48" src="https://skillicons.dev/icons?i=py,java,js,ts,cs,cpp&theme=dark" alt="Python, Java, JavaScript, TypeScript, C#, C++" />
-  </picture>&#160;<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" />
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/sql-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/icons/sql-light.svg" />
     <img width="48" height="48" src="./assets/icons/sql-dark.svg" alt="SQL" />
-  </picture>&#160;<picture>
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust&theme=light" />
-    <img height="48" src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" />
   </picture>
 </p>
 
 #### Web Development
-<p>
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,react,nodejs,express,tailwind,vue&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,react,nodejs,express,tailwind,vue&theme=light" />
-    <img height="48" src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,tailwind,vue&theme=dark" alt="HTML, CSS, React, Node.js, Express, Tailwind CSS, Vue" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=css&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=css&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=express&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=express&theme=dark" alt="Express" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tailwind&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=vue&theme=dark" alt="Vue.js" />
   </picture>
 </p>
 
 #### Databases
-<p>
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql&theme=light" />
-    <img height="48" src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="PostgreSQL, MySQL" />
-  </picture>&#160;<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/oracle-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/icons/oracle-light.svg" />
     <img width="48" height="48" src="./assets/icons/oracle-dark.svg" alt="Oracle" />
-  </picture>&#160;<picture>
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/dbeaver-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/icons/dbeaver-light.svg" />
     <img width="48" height="48" src="./assets/icons/dbeaver-dark.svg" alt="DBeaver" />
@@ -83,12 +147,33 @@ Hi, I'm **Christian** — a Computer Science and Systems Engineering student at 
 </p>
 
 #### Development Tools
-<p>
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=light" />
-    <img height="48" src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark" alt="Git, GitHub, Docker, VS Code, Postman" />
-  </picture>&#160;<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postman&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman" />
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/visualbasic-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/icons/visualbasic-light.svg" />
     <img width="48" height="48" src="./assets/icons/visualbasic-dark.svg" alt="Visual Basic" />
@@ -96,12 +181,18 @@ Hi, I'm **Christian** — a Computer Science and Systems Engineering student at 
 </p>
 
 #### Operating Systems
-<p>
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=windows,ubuntu&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=windows,ubuntu&theme=light" />
-    <img height="48" src="https://skillicons.dev/icons?i=windows,ubuntu&theme=dark" alt="Windows, Ubuntu" />
-  </picture>&#160;<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=windows&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=windows&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=windows&theme=dark" alt="Windows" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ubuntu&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ubuntu&theme=light" />
+    <img width="48" height="48" src="https://skillicons.dev/icons?i=ubuntu&theme=dark" alt="Ubuntu" />
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/fedora-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/icons/fedora-light.svg" />
     <img width="48" height="48" src="./assets/icons/fedora-dark.svg" alt="Fedora" />
